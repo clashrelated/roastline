@@ -1,0 +1,36 @@
+{
+  "name": "roastline",
+  "version": "0.1.0",
+  "description": "Live cost + roasts in your Claude Code spinner and statusline. Zero tokens, zero ads, zero mercy.",
+  "bin": {
+    "roastline": "bin/cli.js"
+  },
+  "files": [
+    "bin",
+    "runtime",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "claude-code",
+    "claude",
+    "statusline",
+    "spinner",
+    "cost",
+    "usage",
+    "roast",
+    "terminal"
+  ],
+  "author": "Bhabishya Bhatt",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/clashrelated/roastline.git"
+  },
+  "homepage": "https://github.com/clashrelated/roastline#readme",
+  "bugs": {
+    "url": "https://github.com/clashrelated/roastline/issues"
+  }
+}
